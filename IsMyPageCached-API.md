@@ -40,7 +40,7 @@ Code: 200
 }
 ```
 
-### Content explained
+### Content description
 - `build`: our internal build number. We use it to check which version is being deployed or is serving.
 - `date_utc`: the date/time at which the test was done, in the Coordinated Universal Time (UTC) timezone. It's an easy way to ensure a new test did happen, and that you're not looking at a cached API result.
 - `site_ttfb_ms`: the page's time to first byte (TTFB) of the page being analyzed, in milliseconds. Developers might consider adapting the frequency of the requests based on this.
