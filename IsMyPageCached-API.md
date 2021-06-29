@@ -41,11 +41,11 @@ Code: 200
 ```
 
 ### Content explained
-
-- `date_utc` is the date/time at which the test was done, in the Coordinated Universal Time (UTC) timezone
-- `site_ttfb_ms` is the page's time to first byte (TTFB) of the page being analyzed, in milliseconds
-- `cache_layers` hosts an array of objects, each describing one cache layer (description below)
-- `http_headers` are the page's HTTP headers as fetched during the analysis
+- `build`: our internal build number. We use it to check which version is being deployed or is serving.
+- `date_utc`: the date/time at which the test was done, in the Coordinated Universal Time (UTC) timezone
+- `site_ttfb_ms`: the page's time to first byte (TTFB) of the page being analyzed, in milliseconds
+- `cache_layers`: an array of objects, each describing one cache layer (description below)
+- `http_headers`: the page's HTTP headers as fetched during the analysis
 
 #### Cache layer object description
 
