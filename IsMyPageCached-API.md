@@ -20,7 +20,7 @@ The URL of a webpage for which we want to discover the various visible caching l
 
 Code: 200
 
-Content
+### Content
 
 ```
 {
@@ -39,6 +39,23 @@ Content
     }
 }
 ```
+
+### Content explained
+
+- `date_utc` is the date/time at which the test was done, in the Coordinated Universal Time (UTC) timezone
+- `site_ttfb_ms` is the page's time to first byte (TTFB) of the page being analyzed, in milliseconds
+- `cache_layers` hosts an array of objects, each describing one cache layer (description below)
+- `http_headers` are the page's HTTP headers as fetched during the analysis
+
+#### Cache layer object description
+
+- `name`: is a human-readable description of the layer as detected. Examples: "NGINX SRCache" or "WP SuperCache"
+- `level`: is a human-readable description of the layer's level. possible values are `plugin` `webserver` or `cdn`
+- `level_int`: is the integer representation of the layer's level. 0 = `plugin`, 1 = `webserver`, 2 = `cdn`. This could allow developers to sort, or group layers by type.
+- `hit`: is a boolean that shows if the page was cached at the moment of the test. Note that if it was not cached, the test itself may have fetched it into the cache layer. A subsequent test might reveal this.
+- `age` (optional): the length of time that the page was stored in the cache layer. Not all caching systems provide this information. 
+
+
 Example with ONE cache layer : ?url=https://www.ubergizmo.com
 
 ```
