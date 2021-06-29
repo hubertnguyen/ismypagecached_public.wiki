@@ -1,4 +1,4 @@
-There are several places to cache a web page, and it is also possible to cache them in multiple locations simultaneously. That’s why the notion of “page cache level” is an important concept.
+There are several places to cache a web page, and it is also possible to cache them in multiple locations simultaneously. That’s why the notion of “page cache level” (or "layers") is an important concept.
 
 In our terminology, we determine the level by how close the cached content is to the web browser. The higher the level, and the closer to the browser it is. A web page view from a browser schematically looks like this:
 
