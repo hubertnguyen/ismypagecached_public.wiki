@@ -73,7 +73,7 @@ Example with ONE cache layer : ?url=https://www.ubergizmo.com
 }
 ```
 
-Example with TWO cache layers:
+Example with TWO cache layers: ?url=https://www.thefooddictator.com/
 
 ```
 {
