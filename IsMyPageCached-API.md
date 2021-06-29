@@ -52,23 +52,7 @@ Example with ONE cache layer : ?url=https://www.ubergizmo.com
         "age": 1040
     }],
     "http_headers": {
-        0: "http/1.1 200 ok",
-        8: "x-cacheable: yes:backend-controlled",
-        10: "date: tue, 29 jun 2021 04:11:56 gmt",
-        "accept-ranges": "bytes",
-        "age": "1040",
-        "cache-control": "max-age=0, max-age=0",
-        "connection": "close",
-        "content-length": "173189",
-        "content-type": "text/html; charset=utf-8",
-        "server": "apache/2.4",
-        "vary": "accept-encoding, fastly-ssl",
-        "via": "1.1 varnish",
-        "x-cache": "hit",
-        "x-cache-hits": "1",
-        "x-frame-options": "sameorigin",
-        "x-served-by": "cache-sjc10045-sjc",
-        "x-ubermaxage": "1800"
+        __HEADERS_HERE__
     }
 }
 ```
@@ -92,26 +76,7 @@ Example with TWO cache layers: ?url=https://www.thefooddictator.com/
         "hit": false
     }],
     "http_headers": {
-        "0": "http\/1.1 200 ok",
-        "cache-control": "no-cache",
-        "cf-apo-via": "origin,page-rules",
-        "cf-cache-status": "bypass",
-        "cf-ray": "667021c52c6b3b33-sjc",
-        "cf-request-id": "__ID__",
-        "connection": "close",
-        "content-type": "text\/html; charset=utf-8",
-        "server": "cloudflare",
-        "strict-transport-security": "max-age=31536000; includesubdomains; preload",
-        "vary": "user-agent",
-        "x-content-type-options": "nosniff",
-        "x-nitro-cache": "hit",
-        "x-nitro-cache-from": "drop-in",
-        "x-nitro-rev": "fd811f4",
-        "1": "date: tue, 29 jun 2021 15:19:13 gmt",
-        "11": "expect-ct: max-age=604800, report-uri=\"https:\/\/report-uri.cloudflare.com\/cdn-cgi\/beacon\/expect-ct\"",
-        "16": "report-to: {\"endpoints\":[{\"url\":\"https:\\\/\\\/a.nel.cloudflare.com\\\/report\\\/v2?s=XYZ%3d%3d\"}],\"group\":\"cf-nel\",\"max_age\":604800}",
-        "17": "nel: {\"report_to\":\"cf-nel\",\"max_age\":604800}",
-        "19": "alt-svc: h3-27=\":443\"; ma=86400, h3-28=\":443\"; ma=86400, h3-29=\":443\"; ma=86400, h3=\":443\"; ma=86400"
+        __HEADERS_HERE__
     }
 }
 ```
