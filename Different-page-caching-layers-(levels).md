@@ -30,3 +30,5 @@ Typically, no.
 Having multiple levels of caching can create confusion because most people don’t purge the various caches in the proper order. Users will be confused as to why the content isn’t updated on the public site etc. 
 If you’re not a developer, consult your developer to pick one strategy that fits your situation and budget.
 
+"More caching" is not always "better"
+
