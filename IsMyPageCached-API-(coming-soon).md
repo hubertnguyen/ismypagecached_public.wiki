@@ -1,5 +1,3 @@
-# IsMyPageCached API (coming soon)
-
 The API is currently under internal testing and will be made available to developers who have requested an early access.
 
 ## BASE URL
