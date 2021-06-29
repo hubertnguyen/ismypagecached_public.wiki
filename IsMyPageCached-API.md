@@ -1,5 +1,7 @@
 The API is currently under internal testing and will be made available to developers who have requested an early access.
 
+For any given URL, it will seek caching information across multiple [caching layers](https://github.com/hubertnguyen/ismysitecached_public/wiki/Different-page-caching-layers-(levels)) and return every discovered cache layer, and HIT/MISS status, in an array.
+
 ## BASE URL
 
 To be determined, sorry!
