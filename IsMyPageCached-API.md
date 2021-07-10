@@ -24,19 +24,29 @@ Code: 200
 
 ```
 {
-    "build": "BUILD_STRING",
-    "date_utc": "MM/DD/YYYY H:M:S am/pm",
-    "site_ttfb_ms": INTEGER ,
-    "cache_layers": [{
+  "build": "BUILD_STRING",
+  "date_utc": "MM/DD/YYYY H:M:S am/pm",
+  "data": {
+    "site_ttfb_ms": 123,
+    "cache_layers": [
+      {
         "name": "CACHE LAYER NAME",
         "level": "CACHE LAYER LEVEL DESCRIPTION",
-        "level_int": INTEGER ,
-        "hit": BOOLEAN
-    }],
+        "level_int": 123,
+        "hit": true
+      }
+    ],
     "http_headers": {
-        "Key_1": "Value_1",
-        "Key_2": "Value_2",
+      "Key_1": "Value_1",
+      "Key_2": "Value_2"
     }
+  },
+  "http_response": 123,
+  "errors": {
+    "messages": [
+      "error msg1"
+    ]
+  }
 }
 ```
 
