@@ -18,12 +18,12 @@ The URL of a webpage for which we want to discover the various visible caching l
 
 ### Success Response Codes
 
-- 200: all good
-- 206: request is valid, but no content was fetched. It could be the wrong URL, or the origin response is empty
+- **200**: all good
+- **206**: request is valid, but no content was fetched. It could be the wrong URL, or the origin response is empty
 
 ### Error Response
-- 400: Problem with the API request, usually a malformed URL. Make sure you use a format such as https://www.mydomain.com
-- 503: Service not available. Perhaps a maintenance event
+- **400**: Problem with the API request, usually a malformed URL. Make sure you use a format such as https://www.mydomain.com
+- **503**: Service not available. Perhaps a maintenance event
 
 ### Content
 
