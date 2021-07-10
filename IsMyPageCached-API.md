@@ -1,6 +1,6 @@
 The API is currently under internal testing and will be made available to developers who have requested an early access.
 
-For any given URL, it will seek caching information across multiple [caching layers](https://github.com/hubertnguyen/ismysitecached_public/wiki/Different-page-caching-layers-(levels)) and return every discovered cache layer, and HIT/MISS status, in an array.
+For any given URL, it will seek to cache information across multiple [caching layers](https://github.com/hubertnguyen/ismysitecached_public/wiki/Different-page-caching-layers-(levels)) and return every discovered cache layer, and HIT/MISS status, in an array.
 
 ## BASE URL
 
@@ -16,9 +16,14 @@ To be determined, sorry!
 
 The URL of a webpage for which we want to discover the various visible caching layers. Example: '?url=https://www.ubergizmo.com'
 
-### Success Response
+### Success Response Codes
 
-Code: 200
+- 200: all good
+- 206: request is valid, but no content was fetched. It could be the wrong URL, or the origin response is empty
+
+### Error Response
+- 400: Problem with the API request, usually a malformed URL. Make sure you use a format such as https://www.mydomain.com
+- 503: Service not available. Perhaps a maintenance event
 
 ### Content
 
@@ -66,7 +71,7 @@ Code: 200
 - `age` (optional): the length of time that the page was stored in the cache layer. Not all caching systems provide this information. 
 
 
-Example with ONE cache layer : ?url=https://www.ubergizmo.com
+Example with ONE cache layer: ?url=https://www.ubergizmo.com
 
 ```
 {
