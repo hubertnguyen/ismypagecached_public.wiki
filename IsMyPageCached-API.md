@@ -27,6 +27,8 @@ The URL of a webpage for which we want to discover the various visible caching l
 
 ### Content
 
+We aim to follow the [JSON API](https://jsonapi.org) standard, so our response contains a `data` and an `errors` properties. `data` contains most of the relevant bits of information such as the caching layers. `errors` can be empty, or contain an array of strings that provide more information about any detected issues.
+
 ```
 {
   "build": "BUILD_STRING",
