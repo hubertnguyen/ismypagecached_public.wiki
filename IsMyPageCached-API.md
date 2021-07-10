@@ -77,19 +77,41 @@ Example with ONE cache layer: ?url=https://www.ubergizmo.com
 
 ```
 {
-    "build": "1.016",
-    "date_utc": "06/29/2021 04:11:56 am",
-    "site_ttfb_ms": 60,
-    "cache_layers": [{
+  "build": "1.016",
+  "date_utc": "07/10/2021 03:39:20 am",
+  "data": {
+    "site_ttfb_ms": 118,
+    "cache_layers": [
+      {
         "name": "Fastly",
         "level": "cdn",
         "level_int": 2,
         "hit": true,
-        "age": 1040
-    }],
+        "age": 97
+      }
+    ],
     "http_headers": {
-        __HEADERS_HERE__
+      "0": "http/1.1 200 ok",
+      "8": "x-cacheable: yes:backend-controlled",
+      "10": "date: sat, 10 jul 2021 03:39:20 gmt",
+      "accept-ranges": "bytes",
+      "age": "97",
+      "cache-control": "max-age=0, max-age=0",
+      "connection": "close",
+      "content-length": "173345",
+      "content-type": "text/html; charset=utf-8",
+      "server": "apache/2.4",
+      "vary": "accept-encoding, fastly-ssl",
+      "via": "1.1 varnish",
+      "x-cache": "hit",
+      "x-cache-hits": "1",
+      "x-frame-options": "sameorigin",
+      "x-served-by": "cache-sjc10068-sjc",
+      "x-ubermaxage": "1800"
     }
+  },
+  "http_response": 200,
+  "errors": []
 }
 ```
 
@@ -97,22 +119,29 @@ Example with TWO cache layers: ?url=https://www.thefooddictator.com/
 
 ```
 {
-    "build": "1.016",
-    "date_utc": "06\/29\/2021 03:19:13 pm",
-    "site_ttfb_ms": 393,
-    "cache_layers": [{
+  "build": "1.016",
+  "date_utc": "07/10/2021 03:40:22 am",
+  "data": {
+    "site_ttfb_ms": 284,
+    "cache_layers": [
+      {
         "name": "Nitropack",
         "level": "plugin",
         "level_int": 0,
         "hit": true
-    }, {
+      },
+      {
         "name": "Cloudflare APO",
         "level": "cdn",
         "level_int": 2,
         "hit": false
-    }],
+      }
+    ],
     "http_headers": {
-        __HEADERS_HERE__
+      __HEADERS_HERE___
     }
+  },
+  "http_response": 200,
+  "errors": []
 }
 ```
